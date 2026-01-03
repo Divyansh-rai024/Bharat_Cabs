@@ -1,0 +1,9 @@
+
+{
+  "name": "BharatCab - Premier Indian Taxi App",
+  "description": "A feature-rich taxi booking application tailored for the Indian market, supporting shared and full cab bookings with a specialized driver ecosystem.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
